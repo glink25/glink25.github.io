@@ -1,0 +1,362 @@
+{
+  "blocks": [
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "记账软件已经有这么多了，还能更新出花来吗",
+          "type": "text"
+        }
+      ],
+      "id": "block_5305ecc3-f0ef-45d5-a975-7fe02b65afdd",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default"
+      },
+      "type": "quote"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "一开始做Cent的时候，其实我想的很简单，只需要能让人简简单单地记个帐，顺便用Github同步一下数据，就可以了，期间也逐渐加上了标签管理、预算、周期记账等东西，也都是为了满足基础的记账需求，到后面，似乎也没有什么值得更新的东西了。",
+          "type": "text"
+        }
+      ],
+      "id": "80e725fb-cf91-463a-917d-e19ced5eca6e",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "其实也并不是没有，Github 里还是有很多的feature issue，尤其是关于资产管理/钱包/余额之类的，其实也不是我不想做，而是这些东西在我看来完全可以通过Cent",
+          "type": "text"
+        },
+        {
+          "content": [
+            {
+              "styles": {},
+              "text": "已有的能力",
+              "type": "text"
+            }
+          ],
+          "href": "https://glink25.github.io/post/Cent%E9%AB%98%E7%BA%A7%E8%AE%B0%E8%B4%A6%E6%8C%87%E5%8D%97/",
+          "type": "link"
+        },
+        {
+          "styles": {},
+          "text": "实现，不“值得”单独做成功能。不过尽管Cent已经提供了这些能力，但的确在操作上有些不便，例如涉及转账操作时，还是会比较复杂。我也一直在思考如何既能简化操作，又不影响Cent原本简洁的界面和功能，避免把这些新功能的心智负担扩大到原本不需要这些功能的用户里去。",
+          "type": "text"
+        }
+      ],
+      "id": "fb8781b2-c756-48cc-8953-3b8492d3b929",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "这确实是一个困扰了我很久的问题，既要保持简洁，又要能让真正需要用到的人触手可及，同时还要兼容各个App平台（Cent已有原生iOS和Android版本app），实在是一件难事。我不想简单粗暴地单独给整个Cent硬加上一个转账/余额/报销系统，把整个Cent的数据结构掀个底朝天，这非常不Cent。",
+          "type": "text"
+        }
+      ],
+      "id": "fbca153a-ba1f-4546-bd7d-1d2aa89e5066",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "某天，我在尝试让deepseek给我编写一个小组件时，突然灵光一现，如果小组件不止能用来渲染，还能进行交互，不就能解决这个问题了吗？不过小组件的可展示区域比较小，难以承载许多比较重的交互，例如转账。不过这也好办，提供一个全新的api，让小组件能过自由调出更大的界面进行渲染就好了。小组件本身就是三端分别渲染的，只需要在原来的基础上增加api即可。另外，再给小组件增加写入权限，辅以严格的权限控制，这不就齐活了吗！",
+          "type": "text"
+        }
+      ],
+      "id": "0df3943c-b215-4878-b567-57d524dc120f",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "这个想法让我激动了一晚上没睡着，第二天就火急火燎地写下了完整的",
+          "type": "text"
+        },
+        {
+          "content": [
+            {
+              "styles": {},
+              "text": "3.0提案",
+              "type": "text"
+            }
+          ],
+          "href": "https://github.com/glink25/Cent/issues/365",
+          "type": "link"
+        },
+        {
+          "styles": {},
+          "text": "，除了小组件升级以外，还有AI助手的超级进化，以前ai助手只能简单地查一查数据，加点账单什么的，但是现在deepseek等国模的能力突飞猛进，完全可以胜任更难的工作，因此我顺便决定让AI助手也能之间创建小组件，读取更复杂的skill，完成更困难的工作。",
+          "type": "text"
+        }
+      ],
+      "id": "0dbba122-ad11-48ae-af1f-60643417e93d",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "说干就干，我把提案给了Astra，进行了一顿分析，GPT神力，不过一个下午的时间，整个3.0的版本升级（web版本）就已经完成得差不多了，我进行了试用，对兼容性、部分界面进行了调整，Cent 3.0已经初具雏形。",
+          "type": "text"
+        }
+      ],
+      "id": "969594da-e50b-40d6-81f2-a5958650c7c5",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Cent的3.0大更新包括了以下内容：",
+          "type": "text"
+        }
+      ],
+      "id": "41f9b004-fbd8-49f2-9067-ff4e3da31ed0",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "小组件全新升级，支持更多新特性，包括更大的渲染弹窗、写入账单功能，允许完全自定义你的记账偏好，任何记账功能都可以自己实现。并且全平台（Web/iOS/Android）支持！",
+          "type": "text"
+        }
+      ],
+      "id": "c7c7d591-4d0c-4d70-923e-ed206673e63b",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "可以在",
+          "type": "text"
+        },
+        {
+          "content": [
+            {
+              "styles": {},
+              "text": "Github Dicussion Widgets",
+              "type": "text"
+            }
+          ],
+          "href": "https://github.com/glink25/Cent/discussions/categories/widget-showcase",
+          "type": "link"
+        },
+        {
+          "styles": {},
+          "text": "查看有哪些现成的小组件可以使用，例如资产管理、转账功能、预算功能、报销功能等等",
+          "type": "text"
+        }
+      ],
+      "id": "bac7a899-e0f1-4310-bba5-3ca3afcbe178",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default"
+      },
+      "type": "quote"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "AI助手全面升级，接入AI API后，几乎可以做到任何事情，导入微信/支付宝账单不在话下，还能直接编写小组件，你想要什么记账功能，就能创造什么功能。",
+          "type": "text"
+        }
+      ],
+      "id": "00ebb934-4fe8-4a9b-9fc0-ddf4261f17b5",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "此外，也可以通过Codex等支持Computer Use/Web MCP的agent直接操作Cent web，让更强大的Agent直接帮你处理和分析账单。",
+          "type": "text"
+        }
+      ],
+      "id": "dbcbcbe8-2c8e-4a66-987a-cfc65059be23",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "其他升级：",
+          "type": "text"
+        }
+      ],
+      "id": "38841a26-496d-4526-bb45-6c982a5ec218",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 3,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "地图功能全面升级，统一位置协议，支持了个人Google Map配置",
+          "type": "text"
+        }
+      ],
+      "id": "9ef6dc7a-da9e-4257-aa0a-04b488af1c78",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "App端现在支持图片分享记账（需要deepseek api或者等价的支持多模态的api），将图片分享到Cent app就可以快速识别自动记账。",
+          "type": "text"
+        }
+      ],
+      "id": "bfd1adf9-70aa-4d45-b212-5ba33c1aae3d",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [],
+      "id": "e8896eb4-6970-41a9-82d6-cf190e90f336",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [],
+      "id": "3292c730-91cd-49ec-87e2-113254ff0ba5",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [],
+      "id": "b699c712-d909-4c6f-bd20-454d8ce97efa",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [],
+      "id": "c88faa92-bb10-4660-a76f-0b3e0fb9ca71",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    }
+  ],
+  "createdAt": "2026-11-12T03:06:02.767Z",
+  "id": "page_6fa4a422-d516-468f-8ff1-2a67c660d884",
+  "order": -2,
+  "parentId": "post",
+  "schemaVersion": 1,
+  "title": "Cent 3.0 - 以不变应万变",
+  "type": "page",
+  "updatedAt": "2026-11-16T03:38:06.527Z",
+  "workspaceId": "glink-blog"
+}
