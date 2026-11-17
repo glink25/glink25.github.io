@@ -4,7 +4,7 @@
   "databaseId": "PageMap",
   "id": "record_fe4ca2de-1ead-4f1c-ad26-3129bca43f01",
   "properties": {
-    "draft": true,
+    "draft": false,
     "post": {
       "id": "page_6fa4a422-d516-468f-8ff1-2a67c660d884",
       "kind": "page",
@@ -15,6 +15,6 @@
   },
   "schemaVersion": 1,
   "type": "record",
-  "updatedAt": "2026-11-12T03:06:03.724Z",
+  "updatedAt": "2026-11-17T02:18:59.207Z",
   "workspaceId": "glink-blog"
 }
