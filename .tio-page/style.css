@@ -15,7 +15,7 @@ a {
   color: inherit;
   text-decoration: none;
 }
-a:hover {
+a:not(.brand):hover {
   text-decoration: underline;
 }
 header {
