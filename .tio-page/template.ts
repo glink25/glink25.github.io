@@ -134,7 +134,7 @@ export function blogPlan(
           layout(
             title,
             path,
-            `${home ? `<a class="brand" href="${e(config.websiteUrl)}">${e(config.title)}</a>` : ''}<main class="listing">${home ? '' : `<h1>${e(title)}</h1>`}${items
+            `${home ? `<a class="brand" href="${e(config.websiteUrl)}" style="text-decoration:none">${e(config.title)}</a>` : ''}<main class="listing">${home ? '' : `<h1>${e(title)}</h1>`}${items
               .slice(index * config.pageSize, (index + 1) * config.pageSize)
               .map((post) => card(post, context))
               .join(
