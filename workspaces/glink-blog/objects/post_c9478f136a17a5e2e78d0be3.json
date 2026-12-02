@@ -144,6 +144,25 @@
       "id": "post_c9478f136a17a5e2e78d0be3_b176",
       "props": {},
       "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "content": [
+            {
+              "styles": {},
+              "text": "Cent 官网与 App 下载",
+              "type": "text"
+            }
+          ],
+          "href": "https://www.linkai.work/cent",
+          "type": "link"
+        }
+      ],
+      "id": "post_c9478f136a17a5e2e78d0be3_b177",
+      "props": {},
+      "type": "paragraph"
     }
   ],
   "createdAt": "2026-08-14T10:03:29.292Z",
