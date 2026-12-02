@@ -1,0 +1,20 @@
+{
+  "blocks": [],
+  "createdAt": "2026-12-02T08:29:24.627Z",
+  "databaseId": "PageMap",
+  "id": "record_020cdc85-34c2-4e3f-80b8-c71dbd488387",
+  "properties": {
+    "draft": true,
+    "post": {
+      "id": "page_0b6eb511-c5f3-490a-884e-ae76fbbfe33e",
+      "kind": "page",
+      "workspaceId": "glink-blog"
+    },
+    "tag": [],
+    "title": "未命名"
+  },
+  "schemaVersion": 1,
+  "type": "record",
+  "updatedAt": "2026-12-02T08:29:24.627Z",
+  "workspaceId": "glink-blog"
+}

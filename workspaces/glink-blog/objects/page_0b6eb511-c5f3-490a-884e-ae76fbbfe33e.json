@@ -1,0 +1,466 @@
+{
+  "blocks": [
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "用Web技术实现Harness？这不是老掉牙了吗，opencode、deepseek harness这些哪个不是用Web技术实现的，还能玩出什么花来。",
+          "type": "text"
+        }
+      ],
+      "id": "block_6eb1ca87-166f-494e-a1f1-e262f252df28",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default"
+      },
+      "type": "quote"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "别急，我这里说的Web，可不是用Electron、Nodejs什么的实现一个聊天框，然后对接命令行就行了，而是实打实的，在不接触实机终端环境的情况下，完全用javascript在浏览器里实现80%的本地AI Agent体验，听起来就很酷对吧。",
+          "type": "text"
+        }
+      ],
+      "id": "29974672-8eb0-4177-b0a0-8bd252394af0",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "为什么要做AI助手",
+          "type": "text"
+        }
+      ],
+      "id": "a98133f7-763c-4ed1-89cf-3c25908e7d25",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Cent的AI助手能力其实很早就引入了，有多早呢？早到智谱还在提供glm-4-flash的时候，由于它是免费的，注册就能用，我就马不停蹄就弄出了第一版，当时还写了一篇",
+          "type": "text"
+        },
+        {
+          "content": [
+            {
+              "styles": {},
+              "text": "文章",
+              "type": "text"
+            }
+          ],
+          "href": "https://glink25.github.io/post/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%BC%96%E5%86%99%E8%87%AA%E5%B7%B1%E7%9A%84AI%E8%B4%A6%E5%8D%95Agent/",
+          "type": "link"
+        },
+        {
+          "styles": {},
+          "text": "介绍如何编写一个简单的Agent，正如文章所言，这个网页版Agent非常的“简单”，甚可以说是简陋，为了支持glm-4-flash那孱弱的function call能力，我不得不用强制system prompt+手动匹配xml回复格式的格式来变相让这个模型支持工具调用，从结果来看，虽然耗费了很多精力，但限于模型本身的能力，整个AI助手还是拉了坨大的，基本上处于不可用状态。而当时的AI API价格普遍偏高，大部分API也都还不支持CORS，因此我也就逐渐把重心移到了别的地方，AI助手的开发也告一段落。",
+          "type": "text"
+        }
+      ],
+      "id": "a1072db5-c6f1-44fc-9b08-c21ee59fd3f8",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "不过，我还是非常看好AI助手的潜力，这也是我宁愿用如此拧巴的方式，强行兼容glm-4-flash这么“聪慧”的模型，也要让大家能快速用上AI助手的原因。彼时我已经逐渐放弃了古法编程，开始拥抱Codex了，AI的能力是如此强大，让我意识到不接入AI的产品是没有未来的，不过当时我还没有具体的如何在Cent中融入AI的画面，只是隐约觉得这个东西后面一定会有大用，先做了再说。",
+          "type": "text"
+        }
+      ],
+      "id": "f4c8ba1e-9c83-4696-b25f-ac6adba8cc2b",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "后来，就是大家现在能看到的样子了，现在，Cent的AI助手不仅可以记账，还可以导入其他软件的账单，可以编写小组件，可以识别图片，制定预算，进行年度总结，甚至生成账单小票的图片，跟初版的助手相比简直是天壤之别，最关键的是，Cent的Web版和App版都能用上一样的能力，而这些是如何做到的呢？这就不得不提到Cent AI助手的底层核心：",
+          "type": "text"
+        },
+        {
+          "styles": {
+            "bold": true
+          },
+          "text": "Chaty",
+          "type": "text"
+        }
+      ],
+      "id": "7d0cac97-edbf-4a1b-a258-8f8212af71af",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Code Mode 一生万物",
+          "type": "text"
+        }
+      ],
+      "id": "cc65d30a-a738-445e-bf70-9aa99cbf8087",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "早在做初版AI助手的时候，我就有一种敏锐的“嗅觉”，当时Cent为了丰富能力，要给AI API接口加很多个工具，例如查账单、写账单这样的细碎能力，每种功能都要单独写成工具传入API里，我就在想，能不能提供一个统一的js playground环境，把所有的工具做成js环境里的函数，让AI直接写js代码，然后运行，这样不就可以少写很多工具了吗。当时Claude Code的“All you need is Bash”的理念很出名，于是我就想着能不能用在这里，虽然glm拉了，但是deepseek没有辜负我，playground用起来得心应手，于是我就在Chaty里保留了这个工具。没想到后来Cloudflare专门出了一篇",
+          "type": "text"
+        },
+        {
+          "content": [
+            {
+              "styles": {},
+              "text": "文章",
+              "type": "text"
+            }
+          ],
+          "href": "https://blog.cloudflare.com/code-mode/",
+          "type": "link"
+        },
+        {
+          "styles": {},
+          "text": "来介绍这种理念，还取名为Code Mode。",
+          "type": "text"
+        }
+      ],
+      "id": "07195af9-5519-4556-9ab5-17da89db8b23",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Code Mode的好处实在太多了，除了减少传给API的参数载荷之外，还能让AI自己“摸索”，例如同样是查账单，假如查出来的账单数量很多，如果通过function call直接调用，那么就需要工具本身做专门的优化和归纳，防止结果过长挤爆上下文，这个压缩策略就要考虑得很复杂，也会不可避免地漏掉一些关键信息，但是通过Code Mode，AI就可以先进行尝试，聪明一点的就会知道要先getLength一下，看看到底有多少条，再根据任务的实际情况，抽查几条，或者计算均值，统计词频等等，都可以用js先跑一遍，再根据结果进行二次查询（probe），比起定死的工具压缩策略，这种做法要好太多。这也是常说的为什么换了一个Harness，模型好像就变聪明了，即使模型本身没有变，模型能从环境里获取的信息，也决定了它会如何做出决策。",
+          "type": "text"
+        }
+      ],
+      "id": "7090534b-0181-4593-95c7-951ea69edf2d",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "有时候觉得自己还是有点东西的，不然怎么会和Cloudflare的前沿专家想法们不谋而合呢",
+          "type": "text"
+        }
+      ],
+      "id": "1dcde76c-9ad4-4127-ba72-56824367e1d7",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default"
+      },
+      "type": "quote"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "沙盒-大厦的基石",
+          "type": "text"
+        }
+      ],
+      "id": "fc8fcd90-ee1d-4ab9-afbe-aff7e2316654",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Code Mode想法很美好，但内部实现起来就是dirty work了，为了让模型能有一个干净稳定的环境，如何创造这种环境就需要Harness本身做大量的工作。朋友，听说过Web Containers吗？它可以把整套linux都搬进Web里，别说一个小小的Agent，把Claude Code原样放进来都可以。这么好的技术，Cent当然不会错过啦。",
+          "type": "text"
+        }
+      ],
+      "id": "dbb6adc8-4cb1-496b-a378-08a892d32c3e",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "骗你的，Web Container体积那么大，怎么想都用不了的。Cent本身就是Web应用出身，因此js沙盒是更合适的选择，目前已经有很多成熟的Web沙盒技术，在权衡体积和安全性后，我选择了使用Web Worker作为Chaty沙盒运行时，既能保持极简的代码体积，又能保证足够的安全。",
+          "type": "text"
+        }
+      ],
+      "id": "15c95adf-c4f8-4a19-9fe0-36b7a3425ebb",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "至于沙盒代码怎么通信？怎么防恶意代码？怎么注入工具？让AI干就行了",
+          "type": "text"
+        }
+      ],
+      "id": "4189351d-540d-4376-a62f-83fc373774db",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default"
+      },
+      "type": "quote"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Web Worker天然支持隔离与异步，销毁和重建也很简单，这让每次对话、每轮对话都能拥有单独的运行环境，用完即走，无副作用，是非常理想的沙盒环境。而异步设计对于Code Mode来说至关重要，原因也很简单：授权天然是异步的。",
+          "type": "text"
+        }
+      ],
+      "id": "11cbed04-db1e-423c-9750-edfa45525c86",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "权限",
+          "type": "text"
+        }
+      ],
+      "id": "caa35ee2-3175-4e69-95cc-f8506b1cea2c",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "一个合格的Harness当然不可能让AI拥有无限制的权限，删除、修改等危险权限都必须要用户手动确认，这就引出了Chaty设计里的重要概念：一切皆异步。对于AI来说，异步和同步的代码本质上并无区别，但是异步能让设计者提供更多的可能性，例如在工具函数执行中，弹出授权申请，或者查询高耗时任务等等，使用异步模式会非常的方便，当然，这对于js来说就像吃饭喝水一样简单。",
+          "type": "text"
+        }
+      ],
+      "id": "31ca84a4-f459-4d5c-a846-429dfb844082",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Dry-Run 与撤销",
+          "type": "text"
+        }
+      ],
+      "id": "6673727e-0f4d-4ee5-a355-afe2ea6f1d1a",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "Harness另一个最重要的功能，就是给用户安全感，万一AI改坏了东西怎么办？我能不能在修改前就知道AI会把东西改成什么样？在本地终端环境里，git是安全感的天然来源，改坏了也不要紧，git能还原，但是在Web里，没有git可以用，而且在一开始的设计里，Chaty目标就是能够被用在任何Web App里，而不是仅限记账类型应用，这就要求调用方，例如Cent提供完善的快照系统，由于AI可能在Code Mode里运行任意代码对数据进行更改，那么就很难“预测”某段代码执行结果会是什么，必须要真的执行一遍，因此Chaty提供了dry-run协议，对于实现了该协议的宿主，AI在执行代码时可以先以“dry-run”模式运行，了解这样执行可能导致什么后果，就像命令行工具的--dry-run参数一样。",
+          "type": "text"
+        }
+      ],
+      "id": "ab4b04c1-2f1d-4eae-a47f-4825a0806a2c",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "当然，安全感的最大来源还得是“撤回”，不过，由于Code Mode的存在，数据更改是不可预测的，要求实现完美的撤回，仅靠Chaty本身当然是不行的，必须要宿主实现对应的协议，这也是写Harness时不得不品的dirty work的一环。",
+          "type": "text"
+        }
+      ],
+      "id": "ddeffc3c-991c-40f6-a1e0-17a3ae4f7e88",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "什么，你问Cent有没有完美实现这些协议？我只能说，Chaty提供了一种几乎零成本的撤回实现方式，不需要宿主实现任何协议，猜猜看是什么？没错，就是再给AI发一句“撤回你刚刚的改动”啦～",
+          "type": "text"
+        }
+      ],
+      "id": "2c9ba079-379d-41f2-be23-c6b09ee9019f",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default"
+      },
+      "type": "quote"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "文件系统",
+          "type": "text"
+        }
+      ],
+      "id": "e172b5b3-93c4-47be-9384-536aa0eb0123",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "上下文压缩",
+          "type": "text"
+        }
+      ],
+      "id": "ee9d82c7-e692-45d2-bb35-9bba919005b7",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "宿主",
+          "type": "text"
+        }
+      ],
+      "id": "28b3de63-4f1e-4fa2-b5fd-12e7a579127f",
+      "props": {
+        "backgroundColor": "default",
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "paragraph"
+    }
+  ],
+  "createdAt": "2026-12-02T08:29:23.784Z",
+  "id": "page_0b6eb511-c5f3-490a-884e-ae76fbbfe33e",
+  "order": -3,
+  "parentId": "post",
+  "schemaVersion": 1,
+  "title": "Chaty - 如何在Web上实现Harness",
+  "type": "page",
+  "updatedAt": "2026-12-02T10:21:59.787Z",
+  "workspaceId": "glink-blog"
+}
