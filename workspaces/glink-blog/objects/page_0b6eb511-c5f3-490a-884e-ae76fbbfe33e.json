@@ -131,7 +131,7 @@
       "content": [
         {
           "styles": {},
-          "text": "Code Mode 一生万物",
+          "text": "Code Mode： 一生万物",
           "type": "text"
         }
       ],
@@ -216,7 +216,7 @@
       "content": [
         {
           "styles": {},
-          "text": "沙盒-大厦的基石",
+          "text": "沙盒：大厦的基石",
           "type": "text"
         }
       ],
@@ -302,7 +302,7 @@
       "content": [
         {
           "styles": {},
-          "text": "权限",
+          "text": "权限：恰到好处的边界感",
           "type": "text"
         }
       ],
@@ -338,7 +338,7 @@
       "content": [
         {
           "styles": {},
-          "text": "Dry-Run 与撤销",
+          "text": "Dry-Run 与撤销：必要的安全感",
           "type": "text"
         }
       ],
@@ -407,13 +407,51 @@
       "content": [
         {
           "styles": {},
-          "text": "文件系统",
+          "text": "网络访问：一把双刃剑",
+          "type": "text"
+        }
+      ],
+      "id": "6faa9fe0-05b8-4937-a204-88b6a12edaf4",
+      "props": {
+        "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "文件系统：化腐朽为神奇",
           "type": "text"
         }
       ],
       "id": "e172b5b3-93c4-47be-9384-536aa0eb0123",
       "props": {
         "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
+        "textAlignment": "left",
+        "textColor": "default"
+      },
+      "type": "heading"
+    },
+    {
+      "children": [],
+      "content": [
+        {
+          "styles": {},
+          "text": "在实现了上述的诸多功能后，Chaty已经像模像样了，并且已经能够让AI进行复杂的操作，例如",
+          "type": "text"
+        }
+      ],
+      "id": "4ff826d5-d1c6-4587-adac-62f9a930f12c",
+      "props": {
+        "backgroundColor": "default",
         "textAlignment": "left",
         "textColor": "default"
       },
@@ -424,34 +462,38 @@
       "content": [
         {
           "styles": {},
-          "text": "上下文压缩",
+          "text": "上下文压缩：大道至简",
           "type": "text"
         }
       ],
       "id": "ee9d82c7-e692-45d2-bb35-9bba919005b7",
       "props": {
         "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
         "textAlignment": "left",
         "textColor": "default"
       },
-      "type": "paragraph"
+      "type": "heading"
     },
     {
       "children": [],
       "content": [
         {
           "styles": {},
-          "text": "宿主",
+          "text": "多平台与宿主",
           "type": "text"
         }
       ],
       "id": "28b3de63-4f1e-4fa2-b5fd-12e7a579127f",
       "props": {
         "backgroundColor": "default",
+        "isToggleable": false,
+        "level": 2,
         "textAlignment": "left",
         "textColor": "default"
       },
-      "type": "paragraph"
+      "type": "heading"
     }
   ],
   "createdAt": "2026-12-02T08:29:23.784Z",
@@ -461,6 +503,6 @@
   "schemaVersion": 1,
   "title": "Chaty - 如何在Web上实现Harness",
   "type": "page",
-  "updatedAt": "2026-12-02T10:21:59.787Z",
+  "updatedAt": "2026-12-02T10:26:24.293Z",
   "workspaceId": "glink-blog"
 }
